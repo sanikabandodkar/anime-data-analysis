@@ -23,6 +23,8 @@ Exploratory data analysis of an anime dataset using Python and Pandas.
 ## How to Run
 Install the required libraries:
 
+```bash
 pip install pandas numpy jupyter
+```
 
-Open Anime.ipynb using Jupyter Notebook and run the cells.
+Open `Anime.ipynb` using Jupyter Notebook and run the cells.
